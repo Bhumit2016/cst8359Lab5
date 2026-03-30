@@ -1,0 +1,76 @@
+# =========================
+# .NET / Visual Studio
+# =========================
+
+## Build results
+**/bin/
+**/obj/
+
+## VS user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+
+## VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Logs
+*.log
+
+# =========================
+# NuGet
+# =========================
+**/packages/
+*.nupkg
+
+# =========================
+# ASP.NET Core / Secrets (IMPORTANT)
+# =========================
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+
+# =========================
+# Publish / artifacts
+# =========================
+**/publish/
+**/PubTmp/
+**/*.pubxml.user
+**/Properties/PublishProfiles/*.pubxml.user
+
+# =========================
+# Tests / coverage
+# =========================
+**/TestResults/
+**/coverage/
+**/*.coverage
+**/*.coveragexml
+
+# =========================
+# Node (if any)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Azure local tooling
+# =========================
+.azure/
