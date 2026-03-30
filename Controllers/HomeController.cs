@@ -26,7 +26,7 @@ namespace Lab5_APi.Controllers
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
-            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+            return View(new CreateEventDto { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
         }
     }
 }

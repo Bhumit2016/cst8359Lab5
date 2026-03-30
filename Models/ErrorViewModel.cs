@@ -1,6 +1,6 @@
 namespace Lab5_APi.Models
 {
-    public class ErrorViewModel
+    public class CreateEventDto
     {
         public string? RequestId { get; set; }
 
